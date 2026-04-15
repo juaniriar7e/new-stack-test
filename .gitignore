@@ -1,0 +1,26 @@
+# Bases de datos y archivos de datos (La capa física)
+*.duckdb
+*.db
+**/data/
+**/warehouse/
+
+# dbt (Archivos compilados y logs)
+**/target/
+**/logs/
+dbt_modules/
+**/dbt_packages/
+
+# Python y Entorno
+__pycache__/
+*.py[cod]
+*.class
+shared_venv/
+.env
+.venv/
+env/
+
+# IDEs y Sistema
+.vscode/
+.idea/
+.DS_Store
+*.swp

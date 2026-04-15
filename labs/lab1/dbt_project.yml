@@ -1,0 +1,23 @@
+name: 'cerveza_lab'
+version: '1.0.0'
+config-version: 2
+
+# El nombre del perfil debe coincidir con el que pusimos en profiles.yml
+profile: 'cerveza_lab'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  cerveza_lab:
+    # Configura que los modelos se creen como tablas en DuckDB
+    silver_ventas:
+      materialized: table

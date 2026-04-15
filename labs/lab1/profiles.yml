@@ -1,0 +1,6 @@
+cerveza_lab:
+  outputs:
+    dev:
+      type: duckdb
+      path: /home/jpablo/data-engineering-lab/labs/lab1/data/cerveza_db.duckdb
+  target: dev
